@@ -8,7 +8,7 @@ This repository documents my progress, notes, exercises and experiments while le
 
 - [x] Binary, decimal and hexadecimal number systems
 - [x] Bitwise operators
-- [ ] Bit masks and bit manipulation in practice
+- [x] Bit masks and bit manipulation in practice
 - [ ] C programming fundamentals
 - [ ] Memory, pointers and data representation
 - [ ] Compilation, linking and toolchain
