@@ -19,10 +19,21 @@ This repository documents my progress, notes, exercises and experiments while le
 - [ ] Boot process
 - [ ] Hobby operating system development
 
-## Repository Structure
+
+## Documentation
+
+Progress and learning logs are maintained in:
+
+[`docs/progress-log/`](/learning-log/)
+
+C programming exercises and projects are maintained in:
+
+[`c/`](/c/)
+
+## Repository Structure (for future)
 
 ```text
-fundamentals/  Basic computer science concepts and notes
+learning-log/  Progress and learning logs
 c/            C programming exercises and projects
 assembly/     Assembly language experiments
 computer-architecture/ CPU and hardware concepts
